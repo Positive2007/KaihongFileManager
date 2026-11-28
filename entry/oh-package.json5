@@ -1,0 +1,10 @@
+{
+  "modelVersion": "26.0.0",
+  "name": "entry",
+  "version": "0.1.0",
+  "description": "KaihongOS 文件管理器主模块",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
