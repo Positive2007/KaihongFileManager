@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "KaihongOS 文件管理器主模块"
+    },
+    {
+      "name": "ability_desc",
+      "value": "文件管理器"
+    },
+    {
+      "name": "ability_label",
+      "value": "文件管理器"
+    },
+    {
+      "name": "perm_reason",
+      "value": "用于文件管理应用访问存储卷与公共目录（个人自用工具）"
+    }
+  ]
+}
