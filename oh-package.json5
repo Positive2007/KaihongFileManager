@@ -1,0 +1,10 @@
+{
+  "modelVersion": "26.0.0",
+  "name": "kaihongfilemanager",
+  "version": "0.1.0",
+  "description": "KaihongOS 文件管理器（对标 Windows 资源管理器，分阶段实现）",
+  "main": "",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
